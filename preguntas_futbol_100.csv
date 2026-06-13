@@ -1,0 +1,101 @@
+﻿id,pregunta,opcion_a,opcion_b,opcion_c,opcion_d,respuesta_correcta
+1,¿Qué país ganó el Mundial de 2014?,Brasil,Alemania,Argentina,España,Alemania
+2,¿Quién es conocido como 'El Rey del Fútbol'?,Pelé,Messi,Ronaldo,Mbappé,Pelé
+3,¿Cuántos jugadores hay en un equipo titular?,9,10,11,12,11
+4,¿Qué selección ganó el Mundial de 2022?,Francia,Argentina,Brasil,Croacia,Argentina
+5,¿Qué jugador tiene más Balones de Oro hasta 2026?,Cristiano Ronaldo,Messi,Pelé,Maradona,Messi
+6,¿Qué tarjeta expulsa a un jugador?,Azul,Roja,Verde,Blanca,Roja
+7,¿Cuál es el estadio principal del club Barcelona?,Santiago Bernabéu,Allianz Arena,Camp Nou,Etihad Stadium,Camp Nou
+8,¿Cuál de los siguientes jugadores es Ronaldinho?,Ronaldinho,Andrés Iniesta,Luka Modrić,Diego Maradona,Ronaldinho
+9,¿Cuál de los siguientes jugadores es Cristiano Ronaldo?,Kylian Mbappé,Lionel Messi,Pelé,Cristiano Ronaldo,Cristiano Ronaldo
+10,¿Cuál es el estadio principal del club Manchester City?,Etihad Stadium,Allianz Arena,Santiago Bernabéu,Camp Nou,Etihad Stadium
+11,¿Cuál de los siguientes jugadores es Luka Modrić?,Cristiano Ronaldo,Pelé,Luka Modrić,Neymar,Luka Modrić
+12,¿Cuál de los siguientes jugadores es Luka Modrić?,Cristiano Ronaldo,Kylian Mbappé,Luka Modrić,Ronaldinho,Luka Modrić
+13,¿Cuál de los siguientes jugadores es Pelé?,Luka Modrić,Andrés Iniesta,Pelé,Neymar,Pelé
+14,¿Cuál es el estadio principal del club Manchester City?,Camp Nou,Etihad Stadium,Allianz Arena,Santiago Bernabéu,Etihad Stadium
+15,¿Qué selección nacional está asociada históricamente con Brasil?,Italia,Argentina,Brasil,Portugal,Brasil
+16,¿Qué parte del cuerpo no puede usar un jugador de campo?,Pie,Cabeza,Mano,Pecho,Mano
+17,¿Cuál de los siguientes jugadores es Ronaldinho?,Cristiano Ronaldo,Kylian Mbappé,Pelé,Ronaldinho,Ronaldinho
+18,¿Cuánto dura un partido oficial sin tiempo extra?,60 minutos,70 minutos,90 minutos,120 minutos,90 minutos
+19,¿Cuál es el estadio principal del club Real Madrid?,Camp Nou,Santiago Bernabéu,Etihad Stadium,Allianz Arena,Santiago Bernabéu
+20,¿Cuál es el estadio principal del club Barcelona?,Santiago Bernabéu,Etihad Stadium,Camp Nou,Allianz Arena,Camp Nou
+21,¿Cuál es el estadio principal del club Barcelona?,Allianz Arena,Etihad Stadium,Santiago Bernabéu,Camp Nou,Camp Nou
+22,¿Cuál es el estadio principal del club Manchester City?,Santiago Bernabéu,Etihad Stadium,Camp Nou,Allianz Arena,Etihad Stadium
+23,¿Cuál de los siguientes jugadores es Kylian Mbappé?,Zinedine Zidane,Kylian Mbappé,Diego Maradona,Ronaldinho,Kylian Mbappé
+24,¿Qué tarjeta expulsa a un jugador?,Azul,Roja,Verde,Blanca,Roja
+25,¿Cuánto dura un partido oficial sin tiempo extra?,60 minutos,70 minutos,90 minutos,120 minutos,90 minutos
+26,¿Cuál de los siguientes jugadores es Kylian Mbappé?,Luka Modrić,Kylian Mbappé,Andrés Iniesta,Neymar,Kylian Mbappé
+27,¿Cuál de los siguientes jugadores es Zinedine Zidane?,Diego Maradona,Luka Modrić,Kylian Mbappé,Zinedine Zidane,Zinedine Zidane
+28,¿Cuál de los siguientes jugadores es Kylian Mbappé?,Kylian Mbappé,Pelé,Lionel Messi,Diego Maradona,Kylian Mbappé
+29,¿Cuál es el estadio principal del club Real Madrid?,Etihad Stadium,Santiago Bernabéu,Allianz Arena,Camp Nou,Santiago Bernabéu
+30,¿Qué selección nacional está asociada históricamente con Inglaterra?,Inglaterra,Portugal,Alemania,Uruguay,Inglaterra
+31,¿Cuánto dura un partido oficial sin tiempo extra?,60 minutos,70 minutos,90 minutos,120 minutos,90 minutos
+32,¿Qué selección nacional está asociada históricamente con Portugal?,Uruguay,Portugal,Italia,México,Portugal
+33,¿Qué selección nacional está asociada históricamente con Uruguay?,Alemania,Italia,México,Uruguay,Uruguay
+34,¿Cuál es el estadio principal del club Manchester City?,Etihad Stadium,Santiago Bernabéu,Camp Nou,Allianz Arena,Etihad Stadium
+35,¿Qué selección nacional está asociada históricamente con España?,Argentina,Francia,México,España,España
+36,¿Cuánto dura un partido oficial sin tiempo extra?,60 minutos,70 minutos,90 minutos,120 minutos,90 minutos
+37,¿Cuál de los siguientes jugadores es Lionel Messi?,Diego Maradona,Luka Modrić,Lionel Messi,Pelé,Lionel Messi
+38,¿Qué tarjeta expulsa a un jugador?,Azul,Roja,Verde,Blanca,Roja
+39,¿Cuál es el estadio principal del club Manchester City?,Camp Nou,Santiago Bernabéu,Etihad Stadium,Allianz Arena,Etihad Stadium
+40,¿Cuál es el estadio principal del club Manchester City?,Etihad Stadium,Camp Nou,Santiago Bernabéu,Allianz Arena,Etihad Stadium
+41,¿Cuánto dura un partido oficial sin tiempo extra?,60 minutos,70 minutos,90 minutos,120 minutos,90 minutos
+42,¿Qué selección nacional está asociada históricamente con Portugal?,Portugal,Italia,Argentina,Uruguay,Portugal
+43,¿Qué selección nacional está asociada históricamente con México?,Inglaterra,Brasil,Portugal,México,México
+44,¿Cuál es el estadio principal del club Barcelona?,Etihad Stadium,Allianz Arena,Camp Nou,Santiago Bernabéu,Camp Nou
+45,¿Qué selección nacional está asociada históricamente con Uruguay?,Portugal,Inglaterra,Brasil,Uruguay,Uruguay
+46,¿Qué selección nacional está asociada históricamente con Italia?,México,Italia,Alemania,Argentina,Italia
+47,¿Cuál de los siguientes jugadores es Ronaldinho?,Pelé,Andrés Iniesta,Zinedine Zidane,Ronaldinho,Ronaldinho
+48,¿Qué tarjeta expulsa a un jugador?,Azul,Roja,Verde,Blanca,Roja
+49,¿Qué tarjeta expulsa a un jugador?,Azul,Roja,Verde,Blanca,Roja
+50,¿Cuál de los siguientes jugadores es Luka Modrić?,Kylian Mbappé,Zinedine Zidane,Luka Modrić,Lionel Messi,Luka Modrić
+51,¿Cuánto dura un partido oficial sin tiempo extra?,60 minutos,70 minutos,90 minutos,120 minutos,90 minutos
+52,¿Cuál es el estadio principal del club Real Madrid?,Camp Nou,Allianz Arena,Etihad Stadium,Santiago Bernabéu,Santiago Bernabéu
+53,¿Qué tarjeta expulsa a un jugador?,Azul,Roja,Verde,Blanca,Roja
+54,¿Cuál de los siguientes jugadores es Andrés Iniesta?,Ronaldinho,Pelé,Andrés Iniesta,Neymar,Andrés Iniesta
+55,¿Qué selección nacional está asociada históricamente con México?,Francia,México,Italia,Portugal,México
+56,¿Cuál es el estadio principal del club Barcelona?,Etihad Stadium,Santiago Bernabéu,Allianz Arena,Camp Nou,Camp Nou
+57,¿Qué selección nacional está asociada históricamente con Brasil?,México,Italia,Francia,Brasil,Brasil
+58,¿Cuál de los siguientes jugadores es Zinedine Zidane?,Luka Modrić,Zinedine Zidane,Lionel Messi,Pelé,Zinedine Zidane
+59,¿Cuál es el estadio principal del club Real Madrid?,Etihad Stadium,Allianz Arena,Santiago Bernabéu,Camp Nou,Santiago Bernabéu
+60,¿Cuál de los siguientes jugadores es Ronaldinho?,Neymar,Cristiano Ronaldo,Zinedine Zidane,Ronaldinho,Ronaldinho
+61,¿Qué selección nacional está asociada históricamente con México?,Portugal,Italia,España,México,México
+62,¿Cuál de los siguientes jugadores es Ronaldinho?,Lionel Messi,Diego Maradona,Kylian Mbappé,Ronaldinho,Ronaldinho
+63,¿Cuál de los siguientes jugadores es Andrés Iniesta?,Cristiano Ronaldo,Pelé,Andrés Iniesta,Lionel Messi,Andrés Iniesta
+64,¿Qué selección nacional está asociada históricamente con España?,España,Italia,Argentina,Francia,España
+65,¿Qué tarjeta expulsa a un jugador?,Azul,Roja,Verde,Blanca,Roja
+66,¿Cuál es el estadio principal del club Bayern Múnich?,Etihad Stadium,Santiago Bernabéu,Allianz Arena,Camp Nou,Allianz Arena
+67,¿Qué parte del cuerpo no puede usar un jugador de campo?,Pie,Cabeza,Mano,Pecho,Mano
+68,¿Cuál de los siguientes jugadores es Andrés Iniesta?,Zinedine Zidane,Neymar,Andrés Iniesta,Kylian Mbappé,Andrés Iniesta
+69,¿Cuál es el estadio principal del club Manchester City?,Allianz Arena,Santiago Bernabéu,Camp Nou,Etihad Stadium,Etihad Stadium
+70,¿Cuál es el estadio principal del club Barcelona?,Etihad Stadium,Allianz Arena,Santiago Bernabéu,Camp Nou,Camp Nou
+71,¿Cuánto dura un partido oficial sin tiempo extra?,60 minutos,70 minutos,90 minutos,120 minutos,90 minutos
+72,¿Cuál de los siguientes jugadores es Lionel Messi?,Neymar,Kylian Mbappé,Lionel Messi,Diego Maradona,Lionel Messi
+73,¿Cuánto dura un partido oficial sin tiempo extra?,60 minutos,70 minutos,90 minutos,120 minutos,90 minutos
+74,¿Cuál de los siguientes jugadores es Pelé?,Pelé,Andrés Iniesta,Zinedine Zidane,Lionel Messi,Pelé
+75,¿Cuál de los siguientes jugadores es Neymar?,Neymar,Luka Modrić,Diego Maradona,Kylian Mbappé,Neymar
+76,¿Cuál de los siguientes jugadores es Neymar?,Andrés Iniesta,Cristiano Ronaldo,Neymar,Pelé,Neymar
+77,¿Qué parte del cuerpo no puede usar un jugador de campo?,Pie,Cabeza,Mano,Pecho,Mano
+78,¿Qué tarjeta expulsa a un jugador?,Azul,Roja,Verde,Blanca,Roja
+79,¿Cuánto dura un partido oficial sin tiempo extra?,60 minutos,70 minutos,90 minutos,120 minutos,90 minutos
+80,¿Qué parte del cuerpo no puede usar un jugador de campo?,Pie,Cabeza,Mano,Pecho,Mano
+81,¿Cuál es el estadio principal del club Real Madrid?,Santiago Bernabéu,Allianz Arena,Camp Nou,Etihad Stadium,Santiago Bernabéu
+82,¿Cuál de los siguientes jugadores es Neymar?,Zinedine Zidane,Andrés Iniesta,Luka Modrić,Neymar,Neymar
+83,¿Qué selección nacional está asociada históricamente con Italia?,Brasil,Alemania,Italia,Inglaterra,Italia
+84,¿Cuál de los siguientes jugadores es Zinedine Zidane?,Neymar,Andrés Iniesta,Zinedine Zidane,Pelé,Zinedine Zidane
+85,¿Cuánto dura un partido oficial sin tiempo extra?,60 minutos,70 minutos,90 minutos,120 minutos,90 minutos
+86,¿Qué selección nacional está asociada históricamente con España?,España,Brasil,Inglaterra,Alemania,España
+87,¿Cuánto dura un partido oficial sin tiempo extra?,60 minutos,70 minutos,90 minutos,120 minutos,90 minutos
+88,¿Qué parte del cuerpo no puede usar un jugador de campo?,Pie,Cabeza,Mano,Pecho,Mano
+89,¿Cuál es el estadio principal del club Manchester City?,Etihad Stadium,Camp Nou,Allianz Arena,Santiago Bernabéu,Etihad Stadium
+90,¿Qué tarjeta expulsa a un jugador?,Azul,Roja,Verde,Blanca,Roja
+91,¿Qué selección nacional está asociada históricamente con Francia?,Portugal,Alemania,Uruguay,Francia,Francia
+92,¿Qué selección nacional está asociada históricamente con Brasil?,España,Portugal,Brasil,Alemania,Brasil
+93,¿Cuál de los siguientes jugadores es Andrés Iniesta?,Zinedine Zidane,Cristiano Ronaldo,Andrés Iniesta,Neymar,Andrés Iniesta
+94,¿Qué parte del cuerpo no puede usar un jugador de campo?,Pie,Cabeza,Mano,Pecho,Mano
+95,¿Cuánto dura un partido oficial sin tiempo extra?,60 minutos,70 minutos,90 minutos,120 minutos,90 minutos
+96,¿Qué selección nacional está asociada históricamente con Francia?,Italia,México,Francia,Portugal,Francia
+97,¿Cuál es el estadio principal del club Manchester City?,Camp Nou,Etihad Stadium,Allianz Arena,Santiago Bernabéu,Etihad Stadium
+98,¿Cuál de los siguientes jugadores es Lionel Messi?,Lionel Messi,Diego Maradona,Neymar,Ronaldinho,Lionel Messi
+99,¿Cuál de los siguientes jugadores es Andrés Iniesta?,Zinedine Zidane,Pelé,Andrés Iniesta,Lionel Messi,Andrés Iniesta
+100,¿Cuál de los siguientes jugadores es Ronaldinho?,Pelé,Diego Maradona,Ronaldinho,Kylian Mbappé,Ronaldinho
